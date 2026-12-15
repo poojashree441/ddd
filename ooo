@@ -1,17 +1,1 @@
-4.open jenkins-username is admin,password same or open file explorer,local disk->program data->jenkins->secrets->initial admin password->copy paste
-5. new item
-6. name it smtg
-7. select pipeline ->okay
-8.pipeline script- select pipeline script from scm
-9. in SCM-choose git
-10.paste repository URL
-11. Branch specifier-*/main
-12. go to command prompt
-13. python -- version
-14. where python
-15. copy the one which has bin in it
-16.
- paste in stage 2 of Jenkinsfile(put // in between all words)
-17.commit changes
-18. go to Jenkins app
-19.build now->success
+
